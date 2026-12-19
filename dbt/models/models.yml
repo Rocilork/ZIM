@@ -1,0 +1,72 @@
+version: 2
+
+models:
+  - name: staging
+    description: Часы, прошедшие критические правила ЛР № 3, с признаками подозрительных значений.
+    columns:
+      - name: observed_on
+        description: Дата наблюдения.
+        data_tests: [not_null]
+      - name: hour
+        description: Час суток.
+        data_tests:
+          - not_null
+          # Встроенная проверка диапазона часов: значение обязано быть одним из 24.
+          - accepted_values:
+              arguments:
+                values: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+      - name: rented_bike_count
+        description: Число арендованных велосипедов за час.
+        data_tests: [not_null]
+      - name: season
+        description: Сезон исходного набора.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["Winter", "Spring", "Summer", "Autumn"]
+      - name: functioning_day
+        description: Признак того, что прокат работал в этот час.
+        data_tests: [not_null]
+  - name: quarantine
+    description: Одна строка на исключённую запись с указанием всех её причин.
+    columns:
+      - name: quality_rule_ids
+        description: Машинные идентификаторы нарушенных правил.
+        data_tests: [not_null]
+      - name: quarantine_reason
+        description: Причины исключения записи на русском языке.
+        data_tests: [not_null]
+  - name: checked_rows
+    description: Все исходные записи с рассчитанными признаками нарушений.
+  - name: duplicate_keys
+    description: Сочетания даты и часа, встретившиеся более одного раза.
+  - name: hourly_demand
+    description: Одна строка на час работы проката с календарными и погодными признаками.
+    columns:
+      - name: observed_on
+        data_tests: [not_null]
+      - name: hour
+        data_tests: [not_null]
+      - name: rented_bike_count
+        data_tests: [not_null]
+      - name: day_type
+        description: Тип дня, подготовленный для уточняющей группировки.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["рабочий", "выходной", "праздник"]
+  - name: analysis_base
+    description: Общая основа расчётов ЛР № 5.
+  - name: overall_metrics
+    description: Итоги по всему периоду с разделением открытых и закрытых часов.
+  - name: hourly_metrics
+    description: Показатели и доля открытых часов по часу суток.
+    columns:
+      - name: hour
+        data_tests: [not_null, unique]
+  - name: segment_metrics
+    description: Показатели по типу дня и часу суток.
+  - name: distribution_values
+    description: Отдельные значения спроса для гистограммы ЛР № 7.
+  - name: relationship_values
+    description: Пары «температура - спрос» для диаграммы связи ЛР № 7.

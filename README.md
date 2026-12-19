@@ -50,3 +50,13 @@ docker compose down
 - `scripts/` — кроссплатформенные точки входа для локальных проверок.
 - `dbt/` — dbt-модели, материализуемые во внешние Parquet-файлы SeaweedFS.
 - `infra/` — место для инфраструктурных материалов следующих лабораторных работ.
+
+## Отчёты и итоги
+
+- `docs/final_report.md` — итоговый отчёт по проекту (ЛР № 8): подготовка данных, витрина,
+  расчёт, вывод с графиком, автоматизация через dbt и Airflow.
+- `docs/project_brief.md` — постановка аналитической задачи.
+- `docs/data_quality_report.md`, `docs/mart.md`, `docs/lineage.md`, `docs/metrics.md`,
+  `docs/visual_analysis.md` — отчёты ЛР № 3–7.
+- `reports/figures/` — графики анализа и снимки Airflow и dbt docs.
+

@@ -11,9 +11,11 @@ seed-paths: ["seeds"]
 macro-paths: ["macros"]
 clean-targets: ["target", "dbt_packages", "logs"]
 
-# В :memory:-режиме dbt заново регистрирует внешние upstream-модели как views.
-on-run-start:
-  - "{{ register_upstream_external_models() }}"
+# Значения по умолчанию позволяют запускать dbt без явного --vars.
+# В Airflow переменные переопределяются логической датой запуска.
+vars:
+  source_ingested_on: "2026-11-12"
+  dataset_slug: "seoul_bike"
 
 models:
   itad_labs:
@@ -22,6 +24,10 @@ models:
       +materialized: external
       +format: parquet
     marts:
+      +tags: ["mart"]
+      +materialized: external
+      +format: parquet
+    metrics:
       +tags: ["mart"]
       +materialized: external
       +format: parquet
