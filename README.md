@@ -37,7 +37,7 @@ uv run ruff check .
 docker compose up --build -d
 uv run --env-file .env dbt debug --project-dir dbt --profiles-dir dbt
 uv run --env-file .env dbt build --project-dir dbt --profiles-dir dbt
-uv run --env-file .env python scripts/read_raw.py --path "s3://raw/green_tripdata/ingested_on=2026-01-01/green_tripdata_2025-01.parquet"
+uv run --env-file .env python scripts/read_raw.py --path "s3://raw/seoul_bike/ingested_on=<логическая_дата>/SeoulBikeData.csv"
 docker compose down
 ```
 
@@ -50,3 +50,13 @@ docker compose down
 - `scripts/` — кроссплатформенные точки входа для локальных проверок.
 - `dbt/` — dbt-модели, материализуемые во внешние Parquet-файлы SeaweedFS.
 - `infra/` — место для инфраструктурных материалов следующих лабораторных работ.
+
+## Отчёты и итоги
+
+- `docs/final_report.md` — итоговый отчёт по проекту (ЛР № 8): подготовка данных, витрина,
+  расчёт, вывод с графиком, автоматизация через dbt и Airflow.
+- `docs/project_brief.md` — постановка аналитической задачи.
+- `docs/data_quality_report.md`, `docs/mart.md`, `docs/lineage.md`, `docs/metrics.md`,
+  `docs/visual_analysis.md` — отчёты ЛР № 3–7.
+- `reports/figures/` — графики анализа и снимки Airflow и dbt docs.
+

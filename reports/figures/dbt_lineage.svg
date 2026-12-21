@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1226" height="542" viewBox="0 0 1226 542" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1226" height="542" fill="#FFFFFF"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#98A2B3"/></marker></defs>
+<text x="48" y="40" font-size="23" font-weight="600" fill="#1F2933">Граф происхождения данных dbt</text>
+<text x="48" y="64" font-size="13.5" fill="#52606D">Проект itad_labs: 1 источник, 11 моделей, 21 проверок, снимок 2026-11-12</text>
+<text x="48" y="90" font-size="12.5" font-weight="600" letter-spacing="0.6" fill="#3E4C59">ИСТОЧНИК</text>
+<text x="348" y="90" font-size="12.5" font-weight="600" letter-spacing="0.6" fill="#3E4C59">ПОДГОТОВЛЕННЫЙ СЛОЙ</text>
+<text x="648" y="90" font-size="12.5" font-weight="600" letter-spacing="0.6" fill="#3E4C59">ВИТРИНА</text>
+<text x="948" y="90" font-size="12.5" font-weight="600" letter-spacing="0.6" fill="#3E4C59">ПОКАЗАТЕЛИ</text>
+<path d="M 1178 153.0 C 1063.0 153.0, 1063.0 217.0, 948 217.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 1178 153.0 C 1063.0 153.0, 1063.0 281.0, 948 281.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 1178 153.0 C 1063.0 153.0, 1063.0 345.0, 948 345.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 1178 153.0 C 1063.0 153.0, 1063.0 409.0, 948 409.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 1178 153.0 C 1063.0 153.0, 1063.0 473.0, 948 473.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 578 217.0 C 463.0 217.0, 463.0 345.0, 348 345.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 578 217.0 C 463.0 217.0, 463.0 409.0, 348 409.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 578 281.0 C 463.0 281.0, 463.0 345.0, 348 345.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 578 281.0 C 463.0 281.0, 463.0 409.0, 348 409.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 878 313.0 C 913.0 313.0, 913.0 153.0, 948 153.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 578 409.0 C 613.0 409.0, 613.0 313.0, 648 313.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 278 313.0 C 313.0 313.0, 313.0 217.0, 348 217.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 278 313.0 C 313.0 313.0, 313.0 281.0, 348 281.0" fill="none" stroke="#AEB8C2" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="48" y="290.0" width="230" height="46" rx="8" fill="#DCE6EA" stroke="#2F4858" stroke-width="1.5"/>
+<text x="63" y="318.5" font-size="14.5" font-weight="600" fill="#2F4858">raw.seoul_bike</text>
+<text x="263" y="318.0" font-size="11.5" fill="#6B7280" text-anchor="end">parquet</text>
+<g><circle cx="295" cy="313.0" r="12.5" fill="#FFFFFF" stroke="#2F4858" stroke-width="1.4"/><text x="295" y="317.0" font-size="11.5" font-weight="600" fill="#2F4858" text-anchor="middle">1</text></g>
+<rect x="348" y="194.0" width="230" height="46" rx="8" fill="#E4EDE6" stroke="#4E6D5B" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="363" y="222.5" font-size="14.5" font-weight="600" fill="#4E6D5B">checked_rows</text>
+<text x="563" y="222.0" font-size="11.5" fill="#6B7280" text-anchor="end">временная</text>
+<rect x="348" y="258.0" width="230" height="46" rx="8" fill="#E4EDE6" stroke="#4E6D5B" stroke-width="1.5"/>
+<text x="363" y="286.5" font-size="14.5" font-weight="600" fill="#4E6D5B">duplicate_keys</text>
+<text x="563" y="286.0" font-size="11.5" fill="#6B7280" text-anchor="end">parquet</text>
+<rect x="348" y="322.0" width="230" height="46" rx="8" fill="#E4EDE6" stroke="#4E6D5B" stroke-width="1.5"/>
+<text x="363" y="350.5" font-size="14.5" font-weight="600" fill="#4E6D5B">quarantine</text>
+<text x="563" y="350.0" font-size="11.5" fill="#6B7280" text-anchor="end">parquet</text>
+<g><circle cx="595" cy="345.0" r="12.5" fill="#FFFFFF" stroke="#4E6D5B" stroke-width="1.4"/><text x="595" y="349.0" font-size="11.5" font-weight="600" fill="#4E6D5B" text-anchor="middle">4</text></g>
+<rect x="348" y="386.0" width="230" height="46" rx="8" fill="#E4EDE6" stroke="#4E6D5B" stroke-width="1.5"/>
+<text x="363" y="414.5" font-size="14.5" font-weight="600" fill="#4E6D5B">staging</text>
+<text x="563" y="414.0" font-size="11.5" fill="#6B7280" text-anchor="end">parquet</text>
+<g><circle cx="595" cy="409.0" r="12.5" fill="#FFFFFF" stroke="#4E6D5B" stroke-width="1.4"/><text x="595" y="413.0" font-size="11.5" font-weight="600" fill="#4E6D5B" text-anchor="middle">10</text></g>
+<rect x="648" y="290.0" width="230" height="46" rx="8" fill="#F2E9DA" stroke="#7A5C2E" stroke-width="1.5"/>
+<text x="663" y="318.5" font-size="14.5" font-weight="600" fill="#7A5C2E">hourly_demand</text>
+<text x="863" y="318.0" font-size="11.5" fill="#6B7280" text-anchor="end">parquet</text>
+<g><circle cx="895" cy="313.0" r="12.5" fill="#FFFFFF" stroke="#7A5C2E" stroke-width="1.4"/><text x="895" y="317.0" font-size="11.5" font-weight="600" fill="#7A5C2E" text-anchor="middle">6</text></g>
+<rect x="948" y="130.0" width="230" height="46" rx="8" fill="#E8E4F2" stroke="#5B4E8C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="963" y="158.5" font-size="14.5" font-weight="600" fill="#5B4E8C">analysis_base</text>
+<text x="1163" y="158.0" font-size="11.5" fill="#6B7280" text-anchor="end">временная</text>
+<rect x="948" y="194.0" width="230" height="46" rx="8" fill="#E8E4F2" stroke="#5B4E8C" stroke-width="1.5"/>
+<text x="963" y="222.5" font-size="14.5" font-weight="600" fill="#5B4E8C">distribution_values</text>
+<text x="1163" y="222.0" font-size="11.5" fill="#6B7280" text-anchor="end">parquet</text>
+<rect x="948" y="258.0" width="230" height="46" rx="8" fill="#E8E4F2" stroke="#5B4E8C" stroke-width="1.5"/>
+<text x="963" y="286.5" font-size="14.5" font-weight="600" fill="#5B4E8C">hourly_metrics</text>
+<text x="1163" y="286.0" font-size="11.5" fill="#6B7280" text-anchor="end">parquet</text>
+<g><circle cx="1195" cy="281.0" r="12.5" fill="#FFFFFF" stroke="#5B4E8C" stroke-width="1.4"/><text x="1195" y="285.0" font-size="11.5" font-weight="600" fill="#5B4E8C" text-anchor="middle">3</text></g>
+<rect x="948" y="322.0" width="230" height="46" rx="8" fill="#E8E4F2" stroke="#5B4E8C" stroke-width="1.5"/>
+<text x="963" y="350.5" font-size="14.5" font-weight="600" fill="#5B4E8C">overall_metrics</text>
+<text x="1163" y="350.0" font-size="11.5" fill="#6B7280" text-anchor="end">parquet</text>
+<g><circle cx="1195" cy="345.0" r="12.5" fill="#FFFFFF" stroke="#5B4E8C" stroke-width="1.4"/><text x="1195" y="349.0" font-size="11.5" font-weight="600" fill="#5B4E8C" text-anchor="middle">1</text></g>
+<rect x="948" y="386.0" width="230" height="46" rx="8" fill="#E8E4F2" stroke="#5B4E8C" stroke-width="1.5"/>
+<text x="963" y="414.5" font-size="14.5" font-weight="600" fill="#5B4E8C">relationship_values</text>
+<text x="1163" y="414.0" font-size="11.5" fill="#6B7280" text-anchor="end">parquet</text>
+<rect x="948" y="450.0" width="230" height="46" rx="8" fill="#E8E4F2" stroke="#5B4E8C" stroke-width="1.5"/>
+<text x="963" y="478.5" font-size="14.5" font-weight="600" fill="#5B4E8C">segment_metrics</text>
+<text x="1163" y="478.0" font-size="11.5" fill="#6B7280" text-anchor="end">parquet</text>
+<text x="48" y="524" font-size="11.5" fill="#7B8794">Число в круге - количество проверок модели. Пунктирная рамка - временная модель, которая выполняется внутри сборки и не сохраняется в хранилище.</text>
+</svg>

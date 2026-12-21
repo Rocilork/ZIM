@@ -1,5 +1,7 @@
 .env
 dbt/profiles.yml
+# Служебный файл dbt с идентификатором пользователя, у каждого свой.
+dbt/.user.yml
 .idea/
 .venv/
 __pycache__/

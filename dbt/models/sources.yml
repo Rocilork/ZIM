@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Неизменяемый снимок почасовой статистики проката Seoul Bike за один день загрузки.
+    tables:
+      - name: seoul_bike
+        identifier: seoul_bike
+        tags: [raw]
+        description: >-
+          Записи о прокате велосипедов за один день загрузки. Заголовок исходного файла пропускается:
+          он записан в cp1252, поэтому колонки заданы явными рабочими именами.
+        config:
+          meta:
+            external_location: >-
+              read_csv_auto('s3://raw/seoul_bike/ingested_on={{ var("source_ingested_on") }}/SeoulBikeData.csv',
+              skip=1, header=false, auto_detect=true,
+              column_names=['observed_on', 'rented_bike_count', 'hour', 'temperature_c',
+              'humidity_pct', 'wind_speed_ms', 'visibility_10m', 'dew_point_c',
+              'solar_radiation_mj_m2', 'rainfall_mm', 'snowfall_cm', 'season', 'holiday',
+              'functioning_day'])
