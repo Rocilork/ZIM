@@ -55,3 +55,21 @@ uv run --env-file .env python scripts/read_raw.py --path \
 
 Повторный запуск DAG за ту же логическую дату не создаёт дубликатов: существующий raw-объект
 обнаруживается через `check_for_key` и не перезаписывается.
+
+## Проверка на стенде
+
+Снимки сделаны на стенде из `docker-compose.yml` (`docker compose up -d`, без изменений):
+Airflow 2.10.5, метабаза PostgreSQL 16.8, исполнитель `LocalExecutor`, хранилище SeaweedFS 4.48.
+Перед прогоном тома удалены (`docker compose down -v`), то есть метабаза и бакеты создавались с
+нуля. Логическая дата запуска — `2026-11-12` (`run_id` = `scheduled__2026-11-12T00:00:00+00:00`).
+
+Запуск завершился успешно: весь даг — 7,1 с, из них задача `load_to_raw` — 3,7 с, а
+`wait_for_primary_source` — 1,5 с.
+
+![Успешное выполнение DAG ingest_raw в Airflow](../reports/figures/airflow_dag_ingest_raw.png)
+
+Объект лежит в бакете `raw` по ключу
+`raw/seoul_bike/ingested_on=2026-11-12/SeoulBikeData.csv`, размер 604 166 байт — он совпадает
+с размером исходного HTTP-ответа.
+
+![Объект в бакете raw SeaweedFS](../reports/figures/seaweedfs_raw_bucket.png)
